@@ -13,12 +13,15 @@
  const isLogin = root.dataset.toolLogin === 'true';
  const currentPage = () => decodeURIComponent(location.pathname.split('/').pop() || '');
 
- // An sso app on its own host (e.g. https://melipos.meliq.ai) may ask to come back to any page there.
+ // An sso app on its own host (e.g. https://melipos.meliq.ai), or an sso sub-tool it guards
+ // (e.g. MELI Cardio on https://melidx.meliq.ai), may ask to come back to any page there.
+ const appHosts = new Set(site.routes
+  .filter((route) => route.sso && site.isExternal(route.href) && site.appFor(route.id) === app)
+  .map((route) => new URL(route.href).host));
  function sameAppHost(next) {
-  if (!app.sso || !site.isExternal(app.href)) return null;
   try {
    const url = new URL(next);
-   if (url.protocol !== 'https:' || url.host !== new URL(app.href).host) return null;
+   if (url.protocol !== 'https:' || !appHosts.has(url.host)) return null;
    url.searchParams.delete('token');
    return url.href;
   } catch (_) {
