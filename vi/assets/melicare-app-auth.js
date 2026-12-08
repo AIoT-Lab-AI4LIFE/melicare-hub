@@ -39,6 +39,12 @@
   return url.href;
  }
 
+ // Pages marked <html data-tool-public="true"> open without signing in.
+ if (!isLogin && root.dataset.toolPublic === 'true') {
+  document.body.classList.remove('tool-locked');
+  return;
+ }
+
  if (!isLogin) {
   auth.getValidAccessToken().then((token) => {
    if (!token) {
