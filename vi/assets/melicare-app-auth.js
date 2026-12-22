@@ -71,7 +71,7 @@
    $('tool-login-panel').hidden = register;
    $('tool-register-panel').hidden = !register;
    heading.textContent = register ? 'Tạo tài khoản ' + app.name : 'Chào mừng trở lại';
-   description.textContent = register ? 'Tạo tài khoản MeliAuth để dùng ' + app.name + '.' : 'Đăng nhập để tiếp tục công việc của bạn.';
+   description.textContent = register ? 'Tạo tài khoản để dùng ' + app.name + '.' : 'Đăng nhập để tiếp tục công việc của bạn.';
    tabs.forEach((tab) => {
     const active = tab.dataset.authTab === mode;
     tab.setAttribute('aria-selected', String(active));
@@ -183,8 +183,8 @@
    $('tool-register-panel').hidden = true;
    success.hidden = true;
    heading.textContent = 'Bạn đã đăng nhập';
-   description.textContent = 'Phiên MeliAuth đang hoạt động trên cửa sổ này.';
-   $('tool-preview-account').textContent = (user.displayName || user.username || 'Tài khoản MeliAuth') + (user.username && user.displayName ? ' · ' + user.username : '');
+   description.textContent = 'Phiên đăng nhập đang hoạt động trên cửa sổ này.';
+   $('tool-preview-account').textContent = (user.displayName || user.username || 'Tài khoản') + (user.username && user.displayName ? ' · ' + user.username : '');
   }
   $('tool-preview-continue').addEventListener('click', () => auth.openUrl(target));
   $('tool-preview-logout').addEventListener('click', async () => {

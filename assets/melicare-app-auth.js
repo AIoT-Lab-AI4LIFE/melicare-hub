@@ -71,7 +71,7 @@
    $('tool-login-panel').hidden = register;
    $('tool-register-panel').hidden = !register;
    heading.textContent = register ? 'Create your ' + app.name + ' account' : 'Welcome back';
-   description.textContent = register ? 'Create a MeliAuth account to use ' + app.name + '.' : 'Sign in to continue your work.';
+   description.textContent = register ? 'Create an account to use ' + app.name + '.' : 'Sign in to continue your work.';
    tabs.forEach((tab) => {
     const active = tab.dataset.authTab === mode;
     tab.setAttribute('aria-selected', String(active));
@@ -183,8 +183,8 @@
    $('tool-register-panel').hidden = true;
    success.hidden = true;
    heading.textContent = 'You are signed in';
-   description.textContent = 'A MeliAuth session is active in this window.';
-   $('tool-preview-account').textContent = (user.displayName || user.username || 'MeliAuth account') + (user.username && user.displayName ? ' · ' + user.username : '');
+   description.textContent = 'You are signed in in this window.';
+   $('tool-preview-account').textContent = (user.displayName || user.username || 'Account') + (user.username && user.displayName ? ' · ' + user.username : '');
   }
   $('tool-preview-continue').addEventListener('click', () => auth.openUrl(target));
   $('tool-preview-logout').addEventListener('click', async () => {

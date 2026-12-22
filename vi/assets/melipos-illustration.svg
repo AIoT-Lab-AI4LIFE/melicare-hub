@@ -1,5 +1,5 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" class="mc-care-art mc-care-art-refined" viewBox="0 0 520 320" preserveAspectRatio="xMidYMid meet" role="img" aria-labelledby="mc11-pos-title mc11-pos-desc">
-<title id="mc11-pos-title">MELIPos — diễn biến sau mổ, nhận diện nguy cơ, ưu tiên theo dõi</title><desc id="mc11-pos-desc">Đường diễn biến chỉ số sau mổ vượt vùng cần chú ý. Điểm này được liên kết trực tiếp tới cảnh báo nguy cơ biến chứng và ưu tiên theo dõi người bệnh.</desc>
+<title id="mc11-pos-title">Pos — diễn biến sau mổ, nhận diện nguy cơ, ưu tiên theo dõi</title><desc id="mc11-pos-desc">Đường diễn biến chỉ số sau mổ vượt vùng cần chú ý. Điểm này được liên kết trực tiếp tới cảnh báo nguy cơ biến chứng và ưu tiên theo dõi người bệnh.</desc>
 <defs>
  <linearGradient id="mc11-pos-blue" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#30a8fb"/><stop offset="1" stop-color="#087bda"/></linearGradient>
  <linearGradient id="mc11-pos-area" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#078cf0" stop-opacity=".18"/><stop offset="1" stop-color="#078cf0" stop-opacity="0"/></linearGradient>

@@ -77,7 +77,7 @@
             document.querySelectorAll('[data-mc-account]').forEach((b) => {
                 b.innerHTML = icon + '<span class="mc-account-label"></span>';
                 b.querySelector('span').textContent = user ? user.name : 'Sign in';
-                b.setAttribute('aria-label', user ? 'Account ' + user.name : 'Sign in to MELICARE');
+                b.setAttribute('aria-label', user ? 'Account ' + user.name : 'Sign in to CARE');
                 b.setAttribute('aria-expanded', 'false');
             });
 

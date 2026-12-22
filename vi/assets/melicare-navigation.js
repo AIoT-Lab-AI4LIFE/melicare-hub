@@ -18,8 +18,8 @@
  function init(){
   const host=document.querySelector('[data-mc-switch]');if(!host)return;
   const button=host.querySelector('button');if(!button)return;
-  const panel=document.createElement('nav');panel.id='mc-switch-panel';panel.className='mc-switch-panel';panel.setAttribute('aria-label','Các ứng dụng MELICARE');panel.hidden=true;
-  const title=document.createElement('div');title.className='mc-switch-title';title.textContent='Ứng dụng MELICARE';panel.append(title);
+  const panel=document.createElement('nav');panel.id='mc-switch-panel';panel.className='mc-switch-panel';panel.setAttribute('aria-label','Các ứng dụng CARE');panel.hidden=true;
+  const title=document.createElement('div');title.className='mc-switch-title';title.textContent='Ứng dụng CARE';panel.append(title);
   const current=document.body.dataset.mcPage;
   for(const [group,label] of [['ops','Vận hành bệnh viện'],['care','Khám chữa bệnh']]){
    const section=document.createElement('div');section.className='mc-switch-group';

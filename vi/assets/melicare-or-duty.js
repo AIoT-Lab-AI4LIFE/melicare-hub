@@ -175,7 +175,7 @@
  }
  function showModal(title,body,actions){
   if(!dialog.open){dialogTrigger=document.activeElement;previousOverflow=document.body.style.overflow;}
-  dialog.innerHTML=`<div class="od-dialog-head"><div><h2 id="odDialogTitle">${esc(title)}</h2><p id="odDialogDescription">MELIOR · Khoa mổ · Thông tin minh họa</p></div><button type="button" class="od-btn od-icon-button" data-od-close aria-label="Đóng cửa sổ">${icon('close')}</button></div><div class="od-dialog-body">${body}</div><div class="od-dialog-footer"><span>Dữ liệu mô phỏng · Chưa kết nối bệnh viện</span><div class="od-modal-actions">${actions}<button type="button" class="od-btn od-primary" data-od-close>Đóng</button></div></div>`;
+  dialog.innerHTML=`<div class="od-dialog-head"><div><h2 id="odDialogTitle">${esc(title)}</h2><p id="odDialogDescription">OR · Khoa mổ · Thông tin minh họa</p></div><button type="button" class="od-btn od-icon-button" data-od-close aria-label="Đóng cửa sổ">${icon('close')}</button></div><div class="od-dialog-body">${body}</div><div class="od-dialog-footer"><span>Dữ liệu mô phỏng · Chưa kết nối bệnh viện</span><div class="od-modal-actions">${actions}<button type="button" class="od-btn od-primary" data-od-close>Đóng</button></div></div>`;
   document.body.style.overflow='hidden';if(!dialog.open)dialog.showModal();
   fitDialog();
   requestAnimationFrame(()=>{fitDialog();dialog.querySelector('.od-dialog-body').scrollTop=0;});

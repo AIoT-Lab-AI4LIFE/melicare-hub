@@ -18,8 +18,8 @@
  function init(){
   const host=document.querySelector('[data-mc-switch]');if(!host)return;
   const button=host.querySelector('button');if(!button)return;
-  const panel=document.createElement('nav');panel.id='mc-switch-panel';panel.className='mc-switch-panel';panel.setAttribute('aria-label','MELICARE applications');panel.hidden=true;
-  const title=document.createElement('div');title.className='mc-switch-title';title.textContent='MELICARE applications';panel.append(title);
+  const panel=document.createElement('nav');panel.id='mc-switch-panel';panel.className='mc-switch-panel';panel.setAttribute('aria-label','CARE applications');panel.hidden=true;
+  const title=document.createElement('div');title.className='mc-switch-title';title.textContent='CARE applications';panel.append(title);
   const current=document.body.dataset.mcPage;
   for(const [group,label] of [['ops','Hospital operations'],['care','Clinical care']]){
    const section=document.createElement('div');section.className='mc-switch-group';

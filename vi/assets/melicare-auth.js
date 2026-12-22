@@ -77,7 +77,7 @@
             document.querySelectorAll('[data-mc-account]').forEach((b) => {
                 b.innerHTML = icon + '<span class="mc-account-label"></span>';
                 b.querySelector('span').textContent = user ? user.name : 'Đăng nhập';
-                b.setAttribute('aria-label', user ? 'Tài khoản ' + user.name : 'Đăng nhập MELICARE');
+                b.setAttribute('aria-label', user ? 'Tài khoản ' + user.name : 'Đăng nhập CARE');
                 b.setAttribute('aria-expanded', 'false');
             });
 

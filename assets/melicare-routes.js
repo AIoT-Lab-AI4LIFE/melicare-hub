@@ -11,19 +11,19 @@
 (() => {
     'use strict';
     const routes = [
-        { id: 'melior', module: 'MELIOR', name: 'MELIOR', icon: 'or', href: 'https://melior.meliq.ai/', login: 'MELIOR_Login.html', group: 'ops', tone: '#1689ba', roles: ['admin'], sso: true },
-        { id: 'meliocr', module: 'MELIOCR', name: 'MELIOCR', icon: 'ocr', href: 'https://meliocr.meliq.ai/login', login: 'MELIOCR_Login.html', group: 'ops', tone: '#af801e', roles: ['doctor'], sso: true },
-        { id: 'melivoice', module: 'MELIVoice', name: 'MELIVoice', icon: 'voice', href: 'https://melivoice.meliq.ai/login', login: 'MELIVoice_Login.html', group: 'care', tone: '#8062ba', roles: ['doctor'], sso: true },
-        { id: 'meliguide', module: 'MELIGuide', name: 'MELIGuide', icon: 'guide', href: 'https://medibot.leira.com.vn/login', login: 'MELIGuide_Login.html', group: 'ops', tone: '#328b7b', roles: ['admin'], sso: true },
-        { id: 'melivlm', module: 'MELIVLM', name: 'MELIVLM', icon: 'vlm', href: 'MELI_VLM.html', login: 'MELIVLM_Login.html', group: 'care', tone: '#5377c1', roles: ['doctor'] },
-        { id: 'melicdss', module: 'MELICDSS', name: 'MELICDSS', icon: 'cdss', href: 'https://cdss.meliq.ai/login', login: 'MELICDSS_Login.html', group: 'care', tone: '#418b88', roles: ['doctor'], sso: true },
-        { id: 'melidx', module: 'MELIDx', name: 'MELIDx', icon: 'dx', href: 'MELIDx.html', login: 'MELIDx_Login.html', group: 'care', tone: '#9a69b6', roles: ['doctor'] },
-        { id: 'melipos', module: 'MELIPos', name: 'MELIPos', icon: 'pos', href: 'https://melipos.meliq.ai/MELIPostOp.html', login: 'MELIPos_Login.html', group: 'care', tone: '#c26374', roles: ['doctor'], sso: true },
-        { id: 'melimind', module: 'MELIMind', name: 'MELI Mind', href: 'MELIMind.html', group: 'dx', parent: 'melidx' },
-        { id: 'melistroke', module: 'MELIStroke', name: 'MELI Stroke', href: 'https://melistroke.meliq.ai/', group: 'dx', parent: 'melidx' },
-        { id: 'melicardio', module: 'MELICardio', name: 'MELI Cardio', href: 'https://melidx.meliq.ai/MELICardio.html', group: 'dx', parent: 'melidx', sso: true },
-        { id: 'melialz', module: 'MELIAlz', name: 'MELI Alz', href: 'MELIAlz.html', group: 'dx', parent: 'melidx' },
-        { id: 'melidiabetes', module: 'MELIDiabetes', name: 'MELI Diabetes', href: 'MELIDiabetes.html', group: 'dx', parent: 'melidx' }
+        { id: 'melior', module: 'MELIOR', name: 'OR', icon: 'or', href: 'https://melior.meliq.ai/', login: 'MELIOR_Login.html', group: 'ops', tone: '#1689ba', roles: ['admin'], sso: true },
+        { id: 'meliocr', module: 'MELIOCR', name: 'OCR', icon: 'ocr', href: 'https://meliocr.meliq.ai/login', login: 'MELIOCR_Login.html', group: 'ops', tone: '#af801e', roles: ['doctor'], sso: true },
+        { id: 'melivoice', module: 'MELIVoice', name: 'Voice', icon: 'voice', href: 'https://melivoice.meliq.ai/login', login: 'MELIVoice_Login.html', group: 'care', tone: '#8062ba', roles: ['doctor'], sso: true },
+        { id: 'meliguide', module: 'MELIGuide', name: 'Guide', icon: 'guide', href: 'https://medibot.leira.com.vn/login', login: 'MELIGuide_Login.html', group: 'ops', tone: '#328b7b', roles: ['admin'], sso: true },
+        { id: 'melivlm', module: 'MELIVLM', name: 'VLM', icon: 'vlm', href: 'MELI_VLM.html', login: 'MELIVLM_Login.html', group: 'care', tone: '#5377c1', roles: ['doctor'] },
+        { id: 'melicdss', module: 'MELICDSS', name: 'CDSS', icon: 'cdss', href: 'https://cdss.meliq.ai/login', login: 'MELICDSS_Login.html', group: 'care', tone: '#418b88', roles: ['doctor'], sso: true },
+        { id: 'melidx', module: 'MELIDx', name: 'Dx', icon: 'dx', href: 'MELIDx.html', login: 'MELIDx_Login.html', group: 'care', tone: '#9a69b6', roles: ['doctor'] },
+        { id: 'melipos', module: 'MELIPos', name: 'Pos', icon: 'pos', href: 'https://melipos.meliq.ai/MELIPostOp.html', login: 'MELIPos_Login.html', group: 'care', tone: '#c26374', roles: ['doctor'], sso: true },
+        { id: 'melimind', module: 'MELIMind', name: 'Mind', href: 'MELIMind.html', group: 'dx', parent: 'melidx' },
+        { id: 'melistroke', module: 'MELIStroke', name: 'Stroke', href: 'https://melistroke.meliq.ai/', group: 'dx', parent: 'melidx' },
+        { id: 'melicardio', module: 'MELICardio', name: 'Cardio', href: 'https://melidx.meliq.ai/MELICardio.html', group: 'dx', parent: 'melidx', sso: true },
+        { id: 'melialz', module: 'MELIAlz', name: 'Alz', href: 'MELIAlz.html', group: 'dx', parent: 'melidx' },
+        { id: 'melidiabetes', module: 'MELIDiabetes', name: 'Diabetes', href: 'MELIDiabetes.html', group: 'dx', parent: 'melidx' }
     ].map(route => Object.freeze({ ...route, roles: Object.freeze(route.roles || []) }));
 
     const lookup = new Map();

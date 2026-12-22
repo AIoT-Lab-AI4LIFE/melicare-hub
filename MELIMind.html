@@ -1,7 +1,7 @@
 <!DOCTYPE html>
 
 <html data-workspace-neutral="true" lang="en" data-tool-id="melidx"><head>
-<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>MELIMind</title>
+<meta charset="utf-8"/><meta content="width=device-width,initial-scale=1" name="viewport"/><title>Mind</title>
 <style>:root{--accent:var(--tool-action,#066dbb)}
 :root{
  --bg:var(--tool-soft,#f6f9fc);--surface:#fff;--ink:#10233f;--muted:#687d91;--line:var(--tool-soft,#dbe6ef);
@@ -597,13 +597,13 @@ main{max-width:1180px;margin:auto;padding:24px 22px 44px}
 <link rel="stylesheet" href="assets/language-switch.css">
 <link rel="stylesheet" href="assets/melicare-visual-repair.css">
 </head><body id="mcTypography" class="mc-neutral-workspace mc-dx-child suite-ui suite-mind suite-clinical meli-refined mc-v2 mc-layout-v3 mc-readable tool-locked" data-mc-page="melimind" data-module="MELIMind" style=";--suite-accent:#7062b1;--suite-tint:#f1edfb;--suite-edge:#dbd4f0">
-<header class="suite-header"><div class="suite-bar"><a aria-label="MELIMind" class="suite-brand" href="MELIMind.html"><span class="suite-brand-symbol"><svg aria-hidden="true" class="suite-icon" viewbox="0 0 24 24"><path d="M12 6a3 3 0 0 0-5.8-.9A4 4 0 0 0 4 12a4 4 0 0 0 3 6.8A3 3 0 0 0 12 21V6Zm0 0a3 3 0 0 1 5.8-.9A4 4 0 0 1 20 12a4 4 0 0 1-3 6.8A3 3 0 0 1 12 21"></path><path d="M7 9c2 0 3 1 3 3M6 16c1-2 2-2 4-2M17 9c-2 0-3 1-3 3M18 16c-1-2-2-2-4-2"></path></svg></span><span><span class="suite-word mc-product-name" data-mc-product="melimind"><span class="meli-prefix mc-product-prefix">MELI</span><span class="tool-suffix mc-product-suffix">Mind</span></span></span></a><span class="suite-context"><i></i>CLINICAL CARE</span><div id="meliTopControlsV70"><div id="meliAuthV69">
+<header class="suite-header"><div class="suite-bar"><a aria-label="Mind" class="suite-brand" href="MELIMind.html"><span class="suite-brand-symbol"><svg aria-hidden="true" class="suite-icon" viewbox="0 0 24 24"><path d="M12 6a3 3 0 0 0-5.8-.9A4 4 0 0 0 4 12a4 4 0 0 0 3 6.8A3 3 0 0 0 12 21V6Zm0 0a3 3 0 0 1 5.8-.9A4 4 0 0 1 20 12a4 4 0 0 1-3 6.8A3 3 0 0 1 12 21"></path><path d="M7 9c2 0 3 1 3 3M6 16c1-2 2-2 4-2M17 9c-2 0-3 1-3 3M18 16c-1-2-2-2-4-2"></path></svg></span><span><span class="suite-word mc-product-name" data-mc-product="melimind"><span class="tool-suffix mc-product-suffix">Mind</span></span></span></a><span class="suite-context"><i></i>CLINICAL CARE</span><div id="meliTopControlsV70"><div id="meliAuthV69">
 <button aria-label="Account" data-mc-account="" id="meliAuthBtnV69" type="button">
 <svg viewbox="0 0 24 24"><circle cx="12" cy="8" r="4"></circle><path d="M4.5 21a7.5 7.5 0 0 1 15 0"></path></svg>
 <span class="loginTextV69">Account</span>
 </button>
 </div></div></div></header>
-<nav class="dxNav"><a aria-current="page" class="active" data-mc-route="melimind">MELI Mind</a><a data-mc-route="melistroke">MELI Stroke</a><a data-mc-route="melicardio">MELI Cardio</a><a data-mc-route="melialz">MELI Alz</a><a data-mc-route="melidiabetes">MELI Diabetes</a></nav>
+<nav class="dxNav"><a aria-current="page" class="active" data-mc-route="melimind">Mind</a><a data-mc-route="melistroke">Stroke</a><a data-mc-route="melicardio">Cardio</a><a data-mc-route="melialz">Alz</a><a data-mc-route="melidiabetes">Diabetes</a></nav>
 <main>
 <div class="timeline"><div class="timelineLine"><i id="timelineProgress"></i></div><div class="timelineStep active"><div class="timelineNode">1</div><b>Data entry</b><span>Patient information</span></div><div class="timelineStep"><div class="timelineNode">2</div><b>Data analysis</b><span>Trend &amp; abnormalities</span></div><div class="timelineStep"><div class="timelineNode">3</div><b>Results</b><span>Risk &amp; recommendations</span></div></div>
 <section class="entryCard"><div class="sectionHead"><div><span class="eyebrow">INPUT DATA</span><h2>Mental health symptom assessment &amp; functional impact</h2><p>Enter fields directly or upload relevant data.</p></div></div>
@@ -739,7 +739,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  if(progress){const sync=()=>progress.parentElement.style.setProperty('--suite-progress',progress.style.width||'0%');sync();new MutationObserver(sync).observe(progress,{attributes:true,attributeFilter:['style']});}
  // The native login form is a local UI demo, not a server authentication flow.
  if(modal){
-   modal.setAttribute('role','dialog');modal.setAttribute('aria-modal','true');modal.setAttribute('aria-label',"Sign in to MELICARE");
+   modal.setAttribute('role','dialog');modal.setAttribute('aria-modal','true');modal.setAttribute('aria-label',"Sign in to CARE");
    const observer=new MutationObserver(()=>{if(modal.classList.contains('open')){setTimeout(()=>modal.querySelector('input')?.focus(),40);if(nav){nav.classList.remove('open');$('meliAppNavBtnV62')?.setAttribute('aria-expanded','false');}}});
    observer.observe(modal,{attributes:true,attributeFilter:['class']});
    modal.addEventListener('keydown',e=>{if(e.key!=='Tab')return;const f=[...modal.querySelectorAll('button,input,a,select,textarea')].filter(n=>n.offsetParent!==null&&!n.disabled);if(!f.length)return;const first=f[0],last=f[f.length-1];if(e.shiftKey&&document.activeElement===first){e.preventDefault();last.focus();}else if(!e.shiftKey&&document.activeElement===last){e.preventDefault();first.focus();}});
@@ -749,7 +749,7 @@ document.addEventListener('DOMContentLoaded',()=>{
  document.querySelector('[data-suite-history]')?.addEventListener('click',()=>$('openHistoryBtn')?.click());
  document.querySelector('[data-suite-projects]')?.addEventListener('click',()=>$('openProjectsBtn')?.click());
  // Mirror the compact local-demo label after dynamic UI updates.
- if(nav)nav.setAttribute('aria-label',"Switch MELICARE application");
+ if(nav)nav.setAttribute('aria-label',"Switch CARE application");
 });
 </script><script src="assets/language-switch.js"></script>
 </body></html>

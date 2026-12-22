@@ -7,10 +7,11 @@
   ['melimind','Mind'],['melistroke','Stroke'],['melicardio','Cardio'],
   ['melialz','Alz'],['melidiabetes','Diabetes']
  ];
- const products=new Map(definitions.map(([id,suffix])=>[id,{id,suffix,name:'MELI'+suffix}]));
+ const products=new Map(definitions.map(([id,suffix])=>[id,{id,suffix,name:suffix}]));
  const aliases=new Map([['melipostop','melipos'],['meliposopt','melipos']]);
- function product(value){const id=String(value).replace(/\s+/g,'').toLowerCase();return products.get(aliases.get(id)||id);}
- function parts(p){return '<span class="meli-prefix mc-product-prefix">MELI</span><span class="tool-suffix mc-product-suffix">'+p.suffix+'</span>';}
+ // Accepts the internal id/module ("MELIOR") and the displayed name ("OR").
+ function product(value){const id=String(value).replace(/\s+/g,'').toLowerCase(),full='meli'+id;return products.get(aliases.get(id)||id)||products.get(aliases.get(full)||full);}
+ function parts(p){return '<span class="tool-suffix mc-product-suffix">'+p.suffix+'</span>';}
  function productHTML(name,extra=''){
   const p=product(name);if(!p)return '';
   const safeClass=String(extra).replace(/[^a-zA-Z0-9_ -]/g,'');
